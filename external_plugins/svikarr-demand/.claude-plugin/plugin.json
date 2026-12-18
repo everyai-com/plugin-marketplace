@@ -1,0 +1,10 @@
+{
+  "name": "svikarr-demand",
+  "version": "0.1.0",
+  "description": "SVIKARR demand research: find US/AU buyer questions about sourcing furniture and building materials from Foshan, check which sites AI answers cite for them, and write a weekly brief.",
+  "author": { "name": "Every AI", "url": "https://svikarr.com" },
+  "homepage": "https://svikarr.com",
+  "repository": "https://github.com/everyai-com/plugin-marketplace",
+  "license": "MIT",
+  "keywords": ["svikarr", "svikarr demand", "svikarr aeo"]
+}

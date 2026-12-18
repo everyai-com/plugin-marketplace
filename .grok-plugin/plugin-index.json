@@ -1086,6 +1086,25 @@
         ]
       }
     },
+    "svikarr-demand": {
+      "version": "0.1.0",
+      "components": {
+        "skills": [
+          {
+            "name": "check-ai-citations",
+            "description": "For each SVIKARR buyer question, ask an AI answer engine (Exa /answer) and record which sites it cites, whether svikarr…"
+          },
+          {
+            "name": "find-buyer-questions",
+            "description": "Find real questions US and Australian buyers ask on forums about sourcing furniture, kitchens, tiles, windows or lighti…"
+          },
+          {
+            "name": "weekly-demand-brief",
+            "description": "Write SVIKARR's weekly demand brief (new and rising buyer questions, AI-citation leaders and changes, content ideas) in…"
+          }
+        ]
+      }
+    },
     "tavily": {
       "sha": "0cfd0c2be2df4a2a90c683abaadaf36ef7f2f59d",
       "version": "1.0.0",
